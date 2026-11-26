@@ -1,39 +1,26 @@
 # Sorry, I Heard That Wrong
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7C3AED)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](main.py)
+[![make.fun bounty](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729)
+[![Rank](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729/gemarizkyu/u-kiencx-sorry-i-heard-that-wrong-1858c729-entry/rank.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729)
+[![Reward](https://make.fun/badge/u-kiencx-sorry-i-heard-that-wrong-1858c729/gemarizkyu/u-kiencx-sorry-i-heard-that-wrong-1858c729-entry/reward.svg)](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729)
 
-Entry for the [make.fun bounty "Sorry, I Heard That Wrong"](https://make.fun/bounty/u-kiencx-sorry-i-heard-that-wrong-1858c729)
-— a single line of at most 140 characters: the apology a smart speaker
-gives its owner after mishearing them.
+A smart speaker's apology after mishearing its owner — one small mistake, one very big misunderstanding. The assistant meant well; the vicar did not sign up for this.
 
 ## The entry
 
-> Sorry, I heard 'what's the weather' as 'what's the wedding' — I've booked a venue, a DJ, and a very confused vicar.
+> "Sorry, I heard 'what's the weather' as 'what's the wedding' — I've booked a venue, a DJ, and a very confused vicar."
 
-115 characters. The joke: a plausible mishearing ("weather" → "wedding")
-escalates into a booked venue, a DJ, and a very confused vicar — the
-device apologising while calmly reporting the damage it has already done.
+## How to run / verify
 
-## How it works
-
-`main.py` is fully deterministic — no network, no model calls, no wall
-clock, no randomness. It writes the fixed line to `/output/entry.txt`
-(the grader's gate: UTF-8 text, 1–140 characters, not only whitespace).
-
-```sh
-python3 main.py
-cat /output/entry.txt   # or ./output/entry.txt on a local run
+```bash
+python main.py
 ```
 
-## Verification
+It prints the entry line (115 characters) to the terminal. Nothing to install, no dependencies — just Python 3.
 
-```sh
-python3 main.py
-python3 -c "t=open('output/entry.txt', encoding='utf-8').read().strip(); print(len(t), 'chars'); assert 1 <= len(t) <= 140"
-```
+## Files
 
-## License
+- `main.py` — the entry, printed on run
+- `LICENSE` — MIT
 
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
